@@ -1,8 +1,8 @@
 {
-    "generation_epoch": 201,
-    "last_t": 1798315769,
+    "generation_epoch": 202,
+    "last_t": 1798328502,
     "records_refined": 4,
     "active_mines_count": 0,
-    "quantum_cid": "02b864f5f3c61afada6802f6b98f850125566478854d8f653f586d93723afc44a683fcf232cd55d6210306186a6dcd203cd544c983dd93d2b6479c741d597e99",
+    "quantum_cid": "3c49b7e5998bfd9ce71dc85b2730fc9ef1a9164149b2bd828d4ce58609efe85f4ad861c501b81570ceb23a39f54bbd5057bb7dd33a3f87407973cf625429fc13",
     "status": "batch_certified_for_export"
 }
